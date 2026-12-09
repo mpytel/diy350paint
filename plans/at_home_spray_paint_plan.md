@@ -1,21 +1,23 @@
 # At-Home Spray Paint Plan — 2006 Nissan 350Z
 
 ## Overview
-Build and execute a complete at-home exterior paint job for a **2006 Nissan 350Z** using spray paint without a dedicated paint booth, adding front-to-back pinstriping inspired by the reference color/design.
+Build and execute a complete at-home exterior paint job for a **2006 Nissan 350Z** using spray paint without a dedicated paint booth, adding front-to-back pinstriping inspired by `images/pinstripe design and color inspiration.HEIC`.
 
-> **Pending visual inputs:** The two referenced images (`images/Current 2006 350Z exterior condition` and `images/pinstripe design and color inspiration`) are not yet in the repository. Once added, update the condition assessment, bodywork scope, and exact color codes below.
+## Visual Inputs Assessed
+- **Current exterior condition (`images/Current 2006 350Z exterior condition.JPG`):** Black 2006 350Z coupe with 5-spoke silver wheels and silver door handles. The roof shows clear-coat fade/chalky oxidation compared to the glossier hood, fenders, and doors, with minor front-bumper/upper-surface wear typical of sun exposure.
+- **Pinstripe design & color inspiration (`images/pinstripe design and color inspiration.HEIC`):** Car cover featuring **high-visibility neon/lime-yellow (chartreuse) double pinstripes** paired with **silver/reflective accent bands** running from the front bumper, up the hood/fender edge toward the roofline, and across the side mirror.
 
 ## Milestones
 
-### 1. Condition Assessment & Pinstripe Design Selection
-- **Goal:** Document the 350Z's current exterior condition (clear-coat failure, chips, dents, rust, trim/bumper alignment) from `images/Current 2006 350Z exterior condition`, and lock in the base color plus front-to-back pinstripe pattern and color from `images/pinstripe design and color inspiration`.
-- **Key Task:** Review several front-to-back pinstripe design patterns inspired by `images/pinstripe design and color inspiration` (e.g., single/double body-line accent, hood-to-rear-quarter taper, rocker/fender sweep) and pick a final layout.
+### M1. Condition Assessment & Pinstripe Design
+- **Goal:** Document every panel's prep needs (especially the oxidized roof and front bumper) and review 4–5 front-to-back pinstripe patterns inspired by the neon-yellow (and optional silver) lines in `images/pinstripe design and color inspiration.HEIC`.
+- **Key Task:** Review several front-to-back pinstripe design patterns inspired by `images/pinstripe design and color inspiration.HEIC` (e.g., hood-to-roofline fender-edge double stripe, upper beltline/door-handle-level twin pinstripe, front-lip-to-rocker lower accent, and dual-tone neon-yellow + silver accent) and lock in one layout.
 
-### 2. No-Booth Workspace & Surface Preparation
-- **Goal:** Set up a clean, well-ventilated at-home spray area (garage/driveway canopy with plastic sheeting, box fans + furnace filters for dust/overspray control, and respirator/PPE) and complete all masking, trim removal, degreasing, dent/chip filling, and sanding.
+### M2. No-Booth Workspace & Surface Preparation
+- **Goal:** Set up a dust-controlled, ventilated at-home spray zone (garage/carport poly-sheeting enclosure, wet floor, box fans with MERV intake/exhaust filters, and 2K-rated organic-vapor respirator/PPE) and complete masking, trim/light removal, degreasing, feather-edging the roof clear coat, and uniform sanding.
 
-### 3. Primer, Basecoat & Pinstripe Application
-- **Goal:** Apply epoxy/high-build primer, wet/dry sand smooth, lay down even spray-paint basecoat coats with proper flash times, mask and spray (or tape/paint) the front-to-back pinstripe using the selected pattern and inspiration color, and seal everything under a 2K clear coat.
+### M3. Primer, Basecoat, Pinstripe & 2K Clear Coat
+- **Goal:** Prime repaired/oxidized areas (especially the roof and front bumper), wet-sand smooth, spray gloss-black automotive basecoat in overlapping passes, lay out and spray the chosen front-to-back neon-yellow pinstripe with fine-line tape, and seal everything under 2K catalyzed clear coat.
 
-### 4. Curing, Color-Sanding & Final Polish
-- **Goal:** Allow full cure, wet-sand orange peel (1500–3000 grit), compound and polish to an even gloss, and reinstall removed trim, badges, and lighting.
+### M4. Curing, Wet-Sanding & Final Polish
+- **Goal:** Allow full cure, wet-sand dust nibs and orange peel (1500–3000 grit), machine-compound and polish to an even gloss, and reinstall removed trim, badges, and lighting.

@@ -1,82 +1,119 @@
+# piWave for Markdown Pi: diy350paint
+# 2026-12-08: piThen/primwind_req_2026_12_08_01.md (build out 2006 350Z at-home spray paint project with front-to-back pinstriping).
+# Adds milestones M1-M4, four plans linked to plans/at_home_spray_paint_plan.md, nine tasks (including pinstripe pattern review), and three decisions (proposed).
 # Plan: plans/at_home_spray_paint_plan.md
 
-# At-Home Spray Paint Plan — 2006 Nissan 350Z - plan
-parent: diy350paint
-document: Complete plan to prep, spray-paint, pinstripe, and finish a 2006 Nissan 350Z at home without a paint booth, using the current exterior condition image to scope bodywork and the pinstripe inspiration image to guide front-to-back striping color and pattern selection. See plans/at_home_spray_paint_plan.md.
+pi project "diy350paint" "Design and paint a custom exterior for a 2006 Nissan 350Z at home"
 
-# Condition Assessment and Pinstripe Design - arc
-parent: At-Home Spray Paint Plan — 2006 Nissan 350Z
-sd: Delivers a documented exterior condition checklist for the 2006 350Z and a finalized base color plus front-to-back pinstripe pattern and color palette.
-acceptance: Both reference images are added to images/, every damaged or peeling panel is logged, and one pinstripe pattern and color match are selected.
+pi arc "M1 Condition Assessment and Pinstripe Design" "Document 350Z panel condition and select front-to-back pinstripe pattern"
+pi piBody field "acceptance|Every exterior panel's prep scope is logged from the reference photo and one front-to-back pinstripe pattern and color palette is selected|string"
+pi piBody field "order|1|int"
+pi piBody field "status|proposed|string"
+pi piBody field "parent|diy350paint|string"
 
-# Inspect current 2006 350Z exterior condition from reference image - task
-parent: Condition Assessment and Pinstripe Design
-what: Add and review `images/Current 2006 350Z exterior condition`, listing panel-by-panel paint defects, clear-coat peel, dents, rock chips, and trim/bumper issues.
-intent: Knowing the exact starting condition determines whether spot priming or full-panel stripping and filler work are required before spraying.
+pi plan "Condition assessment and pinstripe pattern selection" "Audit black 350Z paint condition and evaluate pinstripe layouts"
+pi piBody field 'document|"See [the plan](plans/at_home_spray_paint_plan.md): documents roof clear-coat oxidation and bumper wear from Current 2006 350Z exterior condition.JPG, and reviews front-to-back pinstripe patterns inspired by the neon-yellow and silver lines in pinstripe design and color inspiration.HEIC."|json'
+pi piBody field "status|draft|string"
+pi piBody field "parent|M1 Condition Assessment and Pinstripe Design|string"
 
-# Review several pinstripe design patterns inspired by reference image - task
-parent: Condition Assessment and Pinstripe Design
-what: Add `images/pinstripe design and color inspiration` and evaluate 3–5 front-to-back pinstripe design patterns (e.g., upper beltline single/double stripe, tapered hood-to-quarter accent, lower rocker sweep) using the inspiration image's color.
-intent: Comparing multiple layouts against the 350Z's body lines ensures the front-to-back stripe complements the car's proportions before masking and painting.
+pi task "Log panel-by-panel exterior condition from reference photo" "Audit roof oxidation, bumper wear, and trim"
+pi piBody field "what|Inspect Current 2006 350Z exterior condition.JPG and the car in person to log clear-coat peel on the roof, front bumper rock chips, door dings, and trim removal points|string"
+pi piBody field "intent|The roof shows heavy clear-coat fade while side panels look glossier, so scoping each panel prevents unnecessary stripping|string"
+pi piBody field "status|open|string"
+pi piBody field "parent|Condition assessment and pinstripe pattern selection|string"
 
-# No-Booth Workspace and Surface Prep - arc
-parent: At-Home Spray Paint Plan — 2006 Nissan 350Z
-sd: Delivers a dust-controlled, ventilated at-home spray zone and a fully masked, sanded, and repaired 350Z body ready for primer.
-acceptance: Temporary poly-sheeting enclosure and filtered airflow are set up, non-painted parts are removed or masked, and all panels are degreased and sanded to target grit.
+pi task "Review several pinstripe design patterns inspired by reference image" "Compare 4-5 front-to-back neon-yellow layouts"
+pi piBody field "what|Sketch or mock up 4-5 front-to-back pinstripe patterns on the 350Z inspired by pinstripe design and color inspiration.HEIC, including fender-crest double neon-yellow lines, beltline twin stripes, lower rocker sweep, and mirror accent|string"
+pi piBody field "intent|Testing multiple front-to-back proportions against the 350Z body lines ensures the stripe flows cleanly from bumper to quarter panel before masking|string"
+pi piBody field "status|open|string"
+pi piBody field "parent|Condition assessment and pinstripe pattern selection|string"
 
-# Set up makeshift no-booth spray enclosure and PPE - task
-parent: No-Booth Workspace and Surface Prep
-what: Hang plastic sheeting in the garage/carport, wet the floor to trap dust, rig box fans with MERV-rated intake/exhaust filters, and stage a 2K-rated organic-vapor respirator, goggles, and suit.
-intent: Painting without a booth risks dust nibs and hazardous fumes; controlled airflow and proper PPE protect finish quality and health.
+pi decision "D1: Silver accent alongside neon-yellow pinstripe" "Neon-yellow double pinstripe only"
+pi piBody field "question|Should the front-to-back pinstripe use neon-yellow alone or include the silver band shown in the inspiration image?|string"
+pi piBody field "options|(a) Neon-yellow double pinstripe only on gloss black. (b) Neon-yellow pinstripe paired with a thin silver/metallic border stripe. (c) Single wider neon-yellow stripe.|string"
+pi piBody field "recommendation|(a). A crisp double neon-yellow pinstripe on gloss black pops cleanly against the 350Z curves and silver wheels without competing with the factory silver door handles, and is much easier to mask accurately at home.|string"
+pi piBody field "status|proposed|string"
+pi piBody field "about|Condition assessment and pinstripe pattern selection|string"
 
-# Repair, sand, and mask the 2006 350Z exterior - task
-parent: No-Booth Workspace and Surface Prep
-what: Wash and wax/grease-remove the car, remove headlights/taillights/trim where practical, repair dents or chips identified in the condition assessment, sand panels uniformly, and mask glass, wheel wells, and jams.
-intent: Spray paint adhesion and smooth reflections depend almost entirely on thorough surface prep and clean masking edges.
+pi arc "M2 No-Booth Workspace and Surface Prep" "Set up dust-controlled at-home spray zone and prep 350Z body"
+pi piBody field "acceptance|Poly-sheeting enclosure with filtered airflow and 2K PPE is ready, trim/lights are removed or masked, and all panels are sanded and degreased|string"
+pi piBody field "order|2|int"
+pi piBody field "status|proposed|string"
+pi piBody field "parent|diy350paint|string"
 
-# Primer, Basecoat, Pinstripe, and Clear Coat - arc
-parent: At-Home Spray Paint Plan — 2006 Nissan 350Z
-sd: Delivers cured primer, even spray-painted basecoat, the front-to-back pinstripe in the chosen pattern/color, and a protective 2K clear coat.
-acceptance: All panels have uniform basecoat coverage, the front-to-back pinstripe is crisp with no bleed-through, and 2K clear coat is applied with no runs or dry-spray.
+pi plan "No-booth spray zone and body prep" "Build makeshift enclosure and sand/mask the car"
+pi piBody field 'document|"See [the plan](plans/at_home_spray_paint_plan.md): covers setting up a ventilated, dust-controlled garage or carport enclosure without a booth, plus washing, feather-edging roof oxidation, filling chips, and masking."|json'
+pi piBody field "status|draft|string"
+pi piBody field "parent|M2 No-Booth Workspace and Surface Prep|string"
 
-# Spray primer and basecoat in controlled passes - task
-parent: Primer, Basecoat, Pinstripe, and Clear Coat
-what: Apply high-build/epoxy primer over repaired areas, wet-sand smooth, tack-cloth wipe, and spray basecoat in overlapping 50% passes respecting ambient temperature and flash times.
-intent: Even overlap and proper flash times prevent striping, Tiger-striping, and solvent pop when working with spray cans outdoors or in a garage.
+pi task "Build makeshift no-booth spray enclosure and stage PPE" "Plastic sheeting, filtered box fans, 2K respirator"
+pi piBody field "what|Hang plastic sheeting around the spray bay, wet the floor to trap dust, mount MERV-rated filters on intake and exhaust box fans, and stage a 2K organic-vapor respirator, goggles, and paint suit|string"
+pi piBody field "intent|Controlling airflow and dust nibs makes at-home spray painting viable without a booth while protecting against 2K isocyanate fumes|string"
+pi piBody field "status|open|string"
+pi piBody field "parent|No-booth spray zone and body prep|string"
 
-# Mask and apply front-to-back pinstripe - task
-parent: Primer, Basecoat, Pinstripe, and Clear Coat
-what: Lay out the chosen front-to-back pinstripe pattern with fine-line vinyl tape, spray the inspiration color in light coats, and pull tape while paint is slightly tacky before clear-coating.
-intent: Fine-line tape and timely tape removal produce razor-sharp edges that bury cleanly under clear coat.
+pi task "Strip oxidized roof clear coat, repair chips, sand, and mask" "Feather-edge roof and prep all panels"
+pi piBody field "what|Wash and wax-remove the 350Z, remove headlights, taillights, and door handles where practical, feather-edge the faded roof clear coat, fill bumper chips, scuff-sand all panels, and mask glass and jams|string"
+pi piBody field "intent|Adhesion and a flat reflection depend on removing failed roof clear coat and keeping masking edges clean|string"
+pi piBody field "status|open|string"
+pi piBody field "parent|No-booth spray zone and body prep|string"
 
-# Seal with 2K clear coat - task
-parent: Primer, Basecoat, Pinstripe, and Clear Coat
-what: Apply 2–3 wet coats of 2K catalyzed spray clear coat over the basecoat and pinstripe, allowing full flash time between coats.
-intent: 2K urethane clear provides UV protection, chemical/fuel resistance, and enough film build for wet-sanding and polishing.
+pi arc "M3 Primer, Basecoat, Pinstripe, and Clear Coat" "Apply primer, gloss-black base, pinstripe, and 2K clear"
+pi piBody field "acceptance|Roof and repaired spots are primed smooth, black basecoat is uniform, front-to-back pinstripe is sharp with no bleed, and 2K clear coat is applied|string"
+pi piBody field "order|3|int"
+pi piBody field "status|proposed|string"
+pi piBody field "parent|diy350paint|string"
 
-# Curing, Wet-Sanding, and Polishing - arc
-parent: At-Home Spray Paint Plan — 2006 Nissan 350Z
-sd: Delivers a leveled, high-gloss exterior finish with all trim and lighting reinstalled.
-acceptance: Orange peel and minor dust nibs are wet-sanded flat, compounded/polished to uniform gloss, and all removed parts are reinstalled.
+pi plan "Primer, black basecoat, neon-yellow pinstripe, and 2K clear" "Multi-stage spray-paint application"
+pi piBody field 'document|"See [the plan](plans/at_home_spray_paint_plan.md): sequences high-build primer, gloss-black basecoat passes, fine-line tape masking for the front-to-back neon-yellow pinstripe, and 2K catalyzed clear coat."|json'
+pi piBody field "status|draft|string"
+pi piBody field "parent|M3 Primer, Basecoat, Pinstripe, and Clear Coat|string"
 
-# Wet-sand, compound, polish, and reassemble - task
-parent: Curing, Wet-Sanding, and Polishing
-what: After full cure, wet-sand defects with 1500–3000 grit, machine-compound and polish, then reinstall lights, badges, and trim.
-intent: Color-sanding and polishing eliminate typical no-booth dust nibs and orange peel for a factory-level gloss.
+pi decision "D2: Spray paint system for at-home 350Z finish" "2K catalyzed aerosols plus custom basecoat"
+pi piBody field "question|Which spray paint system should we use for an at-home, no-booth paint job on the 350Z?|string"
+pi piBody field "options|(a) Custom-mixed automotive basecoat aerosol cans paired with 2K catalyzed aerosol primer and 2K clear coat. (b) Standard 1K hardware-store rattle cans. (c) Entry-level HVLP gun with compressor.|string"
+pi piBody field "recommendation|(a). 2K catalyzed aerosols cure chemically for UV and fuel resistance and can be wet-sanded and polished, whereas 1K rattle cans stay soft and fade rapidly without a booth.|string"
+pi piBody field "status|proposed|string"
+pi piBody field "about|Primer, black basecoat, neon-yellow pinstripe, and 2K clear|string"
 
-# Spray paint system for at-home 350Z paint job - decision
-parent: At-Home Spray Paint Plan — 2006 Nissan 350Z
-question: Which spray paint system should we use for an at-home, no-booth paint job on the 350Z?
-options:
-  - 2K catalyzed aerosol cans (e.g., SprayMax 2K primer/clear + custom-mixed automotive basecoat cans)
-  - Standard off-the-shelf 1K rattle cans (Rust-Oleum / Dupli-Color)
-  - Budget HVLP turbine/compressor spray gun with automotive paint
-recommendation: Use custom-mixed automotive basecoat cans paired with 2K catalyzed aerosol primer and 2K clear coat (option 1) because 1K rattle cans lack UV/fuel resistance and fade quickly, while 2K aerosols give durable urethane protection without needing a compressor or booth.
+pi decision "D3: Pinstripe application method" "Painted under 2K clear coat"
+pi piBody field "question|Should the front-to-back neon-yellow pinstripe be painted under the clear coat or applied as vinyl after curing?|string"
+pi piBody field "options|(a) Masked with fine-line tape over basecoat, sprayed, and buried under 2K clear coat. (b) Automotive vinyl pinstripe tape applied over cured clear coat.|string"
+pi piBody field "recommendation|(a). Painting the pinstripe under 2K clear matches the exact inspiration shade, leaves no raised edge to catch wash mitts, and lasts as long as the clear coat.|string"
+pi piBody field "status|proposed|string"
+pi piBody field "about|Primer, black basecoat, neon-yellow pinstripe, and 2K clear|string"
 
-# Pinstripe application method - decision
-parent: At-Home Spray Paint Plan — 2006 Nissan 350Z
-question: Should the front-to-back pinstripe be painted under the clear coat or applied as vinyl after curing?
-options:
-  - Painted with fine-line tape over basecoat and buried under 2K clear coat
-  - Automotive vinyl pinstripe tape applied over cured clear coat
-recommendation: Paint the pinstripe over the basecoat and bury it under 2K clear coat (option 1) so it matches the exact inspiration color, has no raised edge that catches wax/wash mitts, and lasts as long as the clear coat—while still allowing a vinyl test mockup during the pattern review task.
+pi task "Prime repaired panels and spray gloss-black basecoat" "High-build primer, wet-sand, and 50% overlap base"
+pi piBody field "what|Spray 2K primer on the stripped roof and repaired areas, wet-sand with 600 grit, tack-cloth wipe, and apply gloss-black basecoat in 50% overlapping passes obeying flash times|string"
+pi piBody field "intent|Proper flash times and even overlap prevent tiger-striping and solvent pop in an unheated home workspace|string"
+pi piBody field "status|open|string"
+pi piBody field "parent|Primer, black basecoat, neon-yellow pinstripe, and 2K clear|string"
+
+pi task "Mask and spray front-to-back neon-yellow pinstripe" "Fine-line tape layout and light color coats"
+pi piBody field "what|Lay out the chosen front-to-back pinstripe pattern using 1/8-inch fine-line vinyl tape, spray neon-yellow color in light coats, and pull tape while slightly tacky before clear-coating|string"
+pi piBody field "intent|Fine-line vinyl tape and pulling while tacky give razor-sharp edges without lifting basecoat|string"
+pi piBody field "status|open|string"
+pi piBody field "parent|Primer, black basecoat, neon-yellow pinstripe, and 2K clear|string"
+
+pi task "Apply 2K catalyzed clear coat over base and pinstripe" "2-3 wet coats for UV protection and gloss"
+pi piBody field "what|Activate 2K aerosol clear coat cans and spray 2-3 medium-wet coats over the basecoat and pinstripe, allowing full flash time between coats|string"
+pi piBody field "intent|Adequate 2K clear film build protects the neon-yellow pinstripe from UV fade and provides margin for wet-sanding|string"
+pi piBody field "status|open|string"
+pi piBody field "parent|Primer, black basecoat, neon-yellow pinstripe, and 2K clear|string"
+
+pi arc "M4 Curing, Wet-Sanding, and Polishing" "Level orange peel, polish to gloss, and reassemble"
+pi piBody field "acceptance|Dust nibs and orange peel are wet-sanded flat, compounded/polished to uniform gloss, and all removed trim and lights are reinstalled|string"
+pi piBody field "order|4|int"
+pi piBody field "status|proposed|string"
+pi piBody field "parent|diy350paint|string"
+
+pi plan "Curing, color-sanding, and final polish" "Finish-leveling and reassembly"
+pi piBody field 'document|"See [the plan](plans/at_home_spray_paint_plan.md): covers cure wait time, progressive wet-sanding to remove no-booth dust nibs, machine compounding/polishing, and trim reinstallation."|json'
+pi piBody field "status|draft|string"
+pi piBody field "parent|M4 Curing, Wet-Sanding, and Polishing|string"
+
+pi task "Wet-sand, compound, polish, and reinstall trim" "1500-3000 grit leveling and reassembly"
+pi piBody field "what|Wait for full 2K cure, wet-sand dust nibs and orange peel with 1500-3000 grit, machine-compound and polish to uniform gloss, and reinstall lights, door handles, and badges|string"
+pi piBody field "intent|Color-sanding and polishing erase typical no-booth dust nibs and yield a deep gloss finish|string"
+pi piBody field "status|open|string"
+pi piBody field "parent|Curing, color-sanding, and final polish|string"
