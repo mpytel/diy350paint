@@ -1,0 +1,82 @@
+# Plan: plans/at_home_spray_paint_plan.md
+
+# At-Home Spray Paint Plan — 2006 Nissan 350Z - plan
+parent: diy350paint
+document: Complete plan to prep, spray-paint, pinstripe, and finish a 2006 Nissan 350Z at home without a paint booth, using the current exterior condition image to scope bodywork and the pinstripe inspiration image to guide front-to-back striping color and pattern selection. See plans/at_home_spray_paint_plan.md.
+
+# Condition Assessment and Pinstripe Design - arc
+parent: At-Home Spray Paint Plan — 2006 Nissan 350Z
+sd: Delivers a documented exterior condition checklist for the 2006 350Z and a finalized base color plus front-to-back pinstripe pattern and color palette.
+acceptance: Both reference images are added to images/, every damaged or peeling panel is logged, and one pinstripe pattern and color match are selected.
+
+# Inspect current 2006 350Z exterior condition from reference image - task
+parent: Condition Assessment and Pinstripe Design
+what: Add and review `images/Current 2006 350Z exterior condition`, listing panel-by-panel paint defects, clear-coat peel, dents, rock chips, and trim/bumper issues.
+intent: Knowing the exact starting condition determines whether spot priming or full-panel stripping and filler work are required before spraying.
+
+# Review several pinstripe design patterns inspired by reference image - task
+parent: Condition Assessment and Pinstripe Design
+what: Add `images/pinstripe design and color inspiration` and evaluate 3–5 front-to-back pinstripe design patterns (e.g., upper beltline single/double stripe, tapered hood-to-quarter accent, lower rocker sweep) using the inspiration image's color.
+intent: Comparing multiple layouts against the 350Z's body lines ensures the front-to-back stripe complements the car's proportions before masking and painting.
+
+# No-Booth Workspace and Surface Prep - arc
+parent: At-Home Spray Paint Plan — 2006 Nissan 350Z
+sd: Delivers a dust-controlled, ventilated at-home spray zone and a fully masked, sanded, and repaired 350Z body ready for primer.
+acceptance: Temporary poly-sheeting enclosure and filtered airflow are set up, non-painted parts are removed or masked, and all panels are degreased and sanded to target grit.
+
+# Set up makeshift no-booth spray enclosure and PPE - task
+parent: No-Booth Workspace and Surface Prep
+what: Hang plastic sheeting in the garage/carport, wet the floor to trap dust, rig box fans with MERV-rated intake/exhaust filters, and stage a 2K-rated organic-vapor respirator, goggles, and suit.
+intent: Painting without a booth risks dust nibs and hazardous fumes; controlled airflow and proper PPE protect finish quality and health.
+
+# Repair, sand, and mask the 2006 350Z exterior - task
+parent: No-Booth Workspace and Surface Prep
+what: Wash and wax/grease-remove the car, remove headlights/taillights/trim where practical, repair dents or chips identified in the condition assessment, sand panels uniformly, and mask glass, wheel wells, and jams.
+intent: Spray paint adhesion and smooth reflections depend almost entirely on thorough surface prep and clean masking edges.
+
+# Primer, Basecoat, Pinstripe, and Clear Coat - arc
+parent: At-Home Spray Paint Plan — 2006 Nissan 350Z
+sd: Delivers cured primer, even spray-painted basecoat, the front-to-back pinstripe in the chosen pattern/color, and a protective 2K clear coat.
+acceptance: All panels have uniform basecoat coverage, the front-to-back pinstripe is crisp with no bleed-through, and 2K clear coat is applied with no runs or dry-spray.
+
+# Spray primer and basecoat in controlled passes - task
+parent: Primer, Basecoat, Pinstripe, and Clear Coat
+what: Apply high-build/epoxy primer over repaired areas, wet-sand smooth, tack-cloth wipe, and spray basecoat in overlapping 50% passes respecting ambient temperature and flash times.
+intent: Even overlap and proper flash times prevent striping, Tiger-striping, and solvent pop when working with spray cans outdoors or in a garage.
+
+# Mask and apply front-to-back pinstripe - task
+parent: Primer, Basecoat, Pinstripe, and Clear Coat
+what: Lay out the chosen front-to-back pinstripe pattern with fine-line vinyl tape, spray the inspiration color in light coats, and pull tape while paint is slightly tacky before clear-coating.
+intent: Fine-line tape and timely tape removal produce razor-sharp edges that bury cleanly under clear coat.
+
+# Seal with 2K clear coat - task
+parent: Primer, Basecoat, Pinstripe, and Clear Coat
+what: Apply 2–3 wet coats of 2K catalyzed spray clear coat over the basecoat and pinstripe, allowing full flash time between coats.
+intent: 2K urethane clear provides UV protection, chemical/fuel resistance, and enough film build for wet-sanding and polishing.
+
+# Curing, Wet-Sanding, and Polishing - arc
+parent: At-Home Spray Paint Plan — 2006 Nissan 350Z
+sd: Delivers a leveled, high-gloss exterior finish with all trim and lighting reinstalled.
+acceptance: Orange peel and minor dust nibs are wet-sanded flat, compounded/polished to uniform gloss, and all removed parts are reinstalled.
+
+# Wet-sand, compound, polish, and reassemble - task
+parent: Curing, Wet-Sanding, and Polishing
+what: After full cure, wet-sand defects with 1500–3000 grit, machine-compound and polish, then reinstall lights, badges, and trim.
+intent: Color-sanding and polishing eliminate typical no-booth dust nibs and orange peel for a factory-level gloss.
+
+# Spray paint system for at-home 350Z paint job - decision
+parent: At-Home Spray Paint Plan — 2006 Nissan 350Z
+question: Which spray paint system should we use for an at-home, no-booth paint job on the 350Z?
+options:
+  - 2K catalyzed aerosol cans (e.g., SprayMax 2K primer/clear + custom-mixed automotive basecoat cans)
+  - Standard off-the-shelf 1K rattle cans (Rust-Oleum / Dupli-Color)
+  - Budget HVLP turbine/compressor spray gun with automotive paint
+recommendation: Use custom-mixed automotive basecoat cans paired with 2K catalyzed aerosol primer and 2K clear coat (option 1) because 1K rattle cans lack UV/fuel resistance and fade quickly, while 2K aerosols give durable urethane protection without needing a compressor or booth.
+
+# Pinstripe application method - decision
+parent: At-Home Spray Paint Plan — 2006 Nissan 350Z
+question: Should the front-to-back pinstripe be painted under the clear coat or applied as vinyl after curing?
+options:
+  - Painted with fine-line tape over basecoat and buried under 2K clear coat
+  - Automotive vinyl pinstripe tape applied over cured clear coat
+recommendation: Paint the pinstripe over the basecoat and bury it under 2K clear coat (option 1) so it matches the exact inspiration color, has no raised edge that catches wax/wash mitts, and lasts as long as the clear coat—while still allowing a vinyl test mockup during the pattern review task.
