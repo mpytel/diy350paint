@@ -1,0 +1,16 @@
+# piWave for Markdown Pi: diy350paint
+# 2026-12-08: piThen/primwind_req_2026_12_08_02.md (apply ratified D1 ruling to M1 and its subordinate plan and task).
+# Updates milestone M1, its plan, and its pinstripe pattern review task to use an interesting neon-green pinstripe only with no silver accent.
+# Plan: plans/at_home_spray_paint_plan.md
+
+pi project "diy350paint" "Design and paint a custom exterior for a 2006 Nissan 350Z at home"
+
+pi set arc "M1 Condition Assessment and Pinstripe Design" "sd|Document 350Z panel condition and select an interesting neon-green front-to-back pinstripe pattern|string" "was|Document 350Z panel condition and select front-to-back pinstripe pattern"
+pi set arc "M1 Condition Assessment and Pinstripe Design" "acceptance|Every exterior panel's prep scope is logged from the reference photo and one interesting neon-green-only front-to-back pinstripe pattern is selected (no silver accent)|string" "was|Every exterior panel's prep scope is logged from the reference photo and one front-to-back pinstripe pattern and color palette is selected"
+
+pi set plan "Condition assessment and pinstripe pattern selection" "sd|Audit black 350Z paint condition and evaluate neon-green-only pinstripe layouts|string" "was|Audit black 350Z paint condition and evaluate pinstripe layouts"
+pi set plan "Condition assessment and pinstripe pattern selection" 'document|"See [the plan](plans/at_home_spray_paint_plan.md): documents roof clear-coat oxidation and bumper wear from Current 2006 350Z exterior condition.JPG, and reviews interesting neon-green-only front-to-back pinstripe patterns (no silver accent, per ratified D1) inspired by pinstripe design and color inspiration.HEIC."|json'
+
+pi set task "Review several pinstripe design patterns inspired by reference image" "sd|Compare 4-5 interesting neon-green-only front-to-back layouts|string" "was|Compare 4-5 front-to-back neon-yellow layouts"
+pi set task "Review several pinstripe design patterns inspired by reference image" "what|Sketch or mock up 4-5 interesting neon-green-only front-to-back pinstripe patterns on the 350Z (no silver accent, per D1), such as variable-width fender-crest sweeps, split double lines, stepped beltline accents, lower rocker darts, and mirror-matched highlights|string" "was|Sketch or mock up 4-5 front-to-back pinstripe patterns on the 350Z inspired by pinstripe design and color inspiration.HEIC, including fender-crest double neon-yellow lines, beltline twin stripes, lower rocker sweep, and mirror accent"
+pi set task "Review several pinstripe design patterns inspired by reference image" "intent|Testing multiple neon-green-only front-to-back proportions against the 350Z body lines ensures an interesting, cohesive stripe from bumper to quarter panel before masking|string" "was|Testing multiple front-to-back proportions against the 350Z body lines ensures the stripe flows cleanly from bumper to quarter panel before masking"
